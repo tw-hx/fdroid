@@ -19,7 +19,7 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1796879631915,
+  "endTimestamp": 1797483983768,
   "failedBuilds": {},
   "jarsigner": "/usr/lib/jvm/java-21-openjdk-amd64/bin/jarsigner",
   "keytool": "/usr/lib/jvm/java-21-openjdk-amd64/bin/keytool",
@@ -33,14 +33,14 @@
     "org.thoughtcrime.securesms"
   ],
   "stages": {
-    "delete_disabled_builds": 1796879624619,
-    "index.make repo": 1796879630055,
-    "prepare_apps repo": 1796879630053,
-    "process_apks": 1796879624620,
-    "read_added_date_from_all_apks": 1796879630053,
-    "remove_apks": 1796879630047,
-    "scan_repo_files": 1796879630047
+    "delete_disabled_builds": 1797483976689,
+    "index.make repo": 1797483981912,
+    "prepare_apps repo": 1797483981910,
+    "process_apks": 1797483976689,
+    "read_added_date_from_all_apks": 1797483981909,
+    "remove_apks": 1797483981904,
+    "scan_repo_files": 1797483981903
   },
-  "startTimestamp": 1796836424000,
+  "startTimestamp": 1797440776000,
   "subcommand": "update"
 }
